@@ -12,3 +12,11 @@ Follows [GSI DEM tile specification](https://maps.gsi.go.jp/development/demtile.
 Zoom Level: 6\
 Derived from EGM2008 Spherical Harmonics\
 Follows GSI DEM tile specification
+
+## JPGEO2024 geoid undulation
+
+`/jpgeo2024/{z}/{x}/{y}.png`\
+Zoom Level: 6\
+Derived from [JPGEO2024](https://service.gsi.go.jp/kiban/app/geoid/) + Hrefconv\
+Follows GSI DEM tile specification\
+Use Approval: 測量法に基づく国土地理院長承認(使用)R 8JHs 681
